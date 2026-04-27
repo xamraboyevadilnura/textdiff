@@ -1,0 +1,1 @@
+function compare() { var t1 = document.getElementById('t1').value, t2 = document.getElementById('t2').value; document.getElementById('result').textContent = t1 === t2 ? '🟢 Bir xil' : '🔴 Farq bor'; }
